@@ -1,13 +1,12 @@
 {
-  "codigo": 110,
-  "nome": "0.4.110",
-  "arquivo": "americo-0.4.110.apk",
-  "sha256": "e7e68884b7ce2681a800a0ac64246ea7460d2849773c32f6ce4ef89a45676a3e",
-  "bytes": 32065070,
+  "codigo": 111,
+  "nome": "0.4.111",
+  "arquivo": "americo-0.4.111.apk",
+  "sha256": "42e9fb3b7f2ede3a2e075b795e1edb294e7205998838f352b3908bfac37bcdc4",
+  "bytes": 32081450,
   "novidades": [
-    "Abrir OS: leia a placa com a câmera",
-    "Carro novo: escolha marca e modelo na lista, sem digitar",
-    "Campo do motor na OS, no PDF e no pedido de peças"
+    "Carro novo: a busca pela placa abre dentro do app",
+    "Marca, modelo, ano, motor, cor e combustível entram sozinhos na OS"
   ],
   "obrigatoria": false
 }
