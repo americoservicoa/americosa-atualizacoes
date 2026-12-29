@@ -1,12 +1,13 @@
 {
-  "codigo": 106,
-  "nome": "0.4.106",
-  "arquivo": "americo-0.4.106.apk",
-  "sha256": "b8e2200d0dbb51322c8deb2220a811f4715b68d3585d1050d406c68462976983",
-  "bytes": 10928415,
+  "codigo": 108,
+  "nome": "0.4.108",
+  "arquivo": "americo-0.4.108.apk",
+  "sha256": "9102135d553f82d82f44cdbb38859eaec048d385c166b2b3580f914e3f0b311f",
+  "bytes": 10938123,
   "novidades": [
-    "Teste da atualização pelo próprio app: se você leu isto, o aviso funcionou",
-    "O link de aprovação do cliente voltou a funcionar"
+    "Som novo nas notificações: turbina, um pouco mais alto",
+    "Checklist mais curto: saíram extintor e documento",
+    "Na OS, o mecânico vê o preço do cliente e a comissão dele"
   ],
   "obrigatoria": false
 }
