@@ -1,0 +1,14 @@
+{
+  "codigo": 105,
+  "nome": "0.4.105",
+  "arquivo": "americo-0.4.105.apk",
+  "sha256": "deeafefd57777ea85f325a1e28664109291bf32e35d4f0dd804447f9e109a6e8",
+  "bytes": 10928415,
+  "novidades": [
+    "O app volta a se atualizar sozinho por este aviso",
+    "Abrir OS começa pela placa, com checklist mais curto",
+    "Na OS, o mecânico vê primeiro o serviço e o relato do cliente",
+    "Serviço fora da tabela pode ser escrito; o administrador dá o preço"
+  ],
+  "obrigatoria": false
+}
