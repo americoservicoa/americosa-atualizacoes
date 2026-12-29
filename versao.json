@@ -1,12 +1,11 @@
 {
-  "codigo": 116,
-  "nome": "0.4.116",
-  "arquivo": "americo-0.4.116.apk",
-  "sha256": "8c4693c5f84f648d1a983f5a2a741f368545f1ba55e969c0ee244b233500b33f",
+  "codigo": 117,
+  "nome": "0.4.117",
+  "arquivo": "americo-0.4.117.apk",
+  "sha256": "5d19cb1d92a5550d6dd1864084e9eca924dc7170dc6b5906ed5294c24fda8940",
   "bytes": 32163594,
   "novidades": [
-    "Orçamento do vendedor: a peça entra com o nome certo, e a marca vem depois",
-    "Telefone e endereço da loja não aparecem mais como peça"
+    "Ao editar a OS, dá para escrever um serviço que não está na tabela"
   ],
   "obrigatoria": false
 }
