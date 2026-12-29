@@ -1,13 +1,12 @@
 {
-  "codigo": 122,
-  "nome": "0.4.122",
-  "arquivo": "americo-0.4.122.apk",
-  "sha256": "2eb7ab08607b02d58e7a030b7fdedbc4b1d49e03a14802512c40fc10efe42549",
-  "bytes": 32212786,
+  "codigo": 124,
+  "nome": "0.4.124",
+  "arquivo": "americo-0.4.124.apk",
+  "sha256": "b5c25328c71ba117fb3bc968bd1dee529524b7018b9f962c1130b06fe2e58d6e",
+  "bytes": 32415450,
   "novidades": [
-    "Mecânico e Mecânico Jr. na mesma OS, com a comissão dividida em 40% e 20%",
-    "O Mecânico Jr. também pode chamar um mecânico para a OS que ele abriu",
-    "Pedido ao vendedor já vai confirmado para envio"
+    "Notificações com o app fechado: em Perfil, “Configurar lembretes”, há um botão que abre direto o “Início automático” do celular",
+    "Mecânico e Mecânico Jr. na mesma OS, com a comissão dividida em 40% e 20%"
   ],
   "obrigatoria": false
 }
