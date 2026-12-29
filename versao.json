@@ -1,12 +1,12 @@
 {
-  "codigo": 114,
-  "nome": "0.4.114",
-  "arquivo": "americo-0.4.114.apk",
-  "sha256": "2dc03d1877c0f189fea85da6b62928f7620ac8a6fb66acfb6bbd7599f5bb6426",
-  "bytes": 32147210,
+  "codigo": 116,
+  "nome": "0.4.116",
+  "arquivo": "americo-0.4.116.apk",
+  "sha256": "8c4693c5f84f648d1a983f5a2a741f368545f1ba55e969c0ee244b233500b33f",
+  "bytes": 32163594,
   "novidades": [
-    "Compartilhe a print do vendedor do WhatsApp com o AmericoSA",
-    "O app separa as peças e já coloca os 20%"
+    "Orçamento do vendedor: a peça entra com o nome certo, e a marca vem depois",
+    "Telefone e endereço da loja não aparecem mais como peça"
   ],
   "obrigatoria": false
 }
