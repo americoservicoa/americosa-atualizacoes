@@ -1,11 +1,12 @@
 {
-  "codigo": 121,
-  "nome": "0.4.121",
-  "arquivo": "americo-0.4.121.apk",
-  "sha256": "45642bbf783b1b2e0b8d90414a61a6c91d325f05666cf5f30a4c6a6d1f380208",
+  "codigo": 122,
+  "nome": "0.4.122",
+  "arquivo": "americo-0.4.122.apk",
+  "sha256": "2eb7ab08607b02d58e7a030b7fdedbc4b1d49e03a14802512c40fc10efe42549",
   "bytes": 32212786,
   "novidades": [
-    "Mecânico Jr. na mesma OS: toque em “+ Mecânico Jr.” dentro da OS e a comissão se divide em 40% e 20%",
+    "Mecânico e Mecânico Jr. na mesma OS, com a comissão dividida em 40% e 20%",
+    "O Mecânico Jr. também pode chamar um mecânico para a OS que ele abriu",
     "Pedido ao vendedor já vai confirmado para envio"
   ],
   "obrigatoria": false
