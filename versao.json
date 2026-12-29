@@ -1,12 +1,12 @@
 {
-  "codigo": 119,
-  "nome": "0.4.119",
-  "arquivo": "americo-0.4.119.apk",
-  "sha256": "726f77388106d389728c625ec2e5b8032f4f4618afb9bb19bc51ac7f4b88111a",
-  "bytes": 32196402,
+  "codigo": 121,
+  "nome": "0.4.121",
+  "arquivo": "americo-0.4.121.apk",
+  "sha256": "45642bbf783b1b2e0b8d90414a61a6c91d325f05666cf5f30a4c6a6d1f380208",
+  "bytes": 32212786,
   "novidades": [
-    "Cliente aprovou? O app já leva para pedir as peças ao vendedor",
-    "Lembrete de pendências a cada 30 minutos: mude o tempo e o horário no Perfil"
+    "Mecânico Jr. na mesma OS: toque em “+ Mecânico Jr.” dentro da OS e a comissão se divide em 40% e 20%",
+    "Pedido ao vendedor já vai confirmado para envio"
   ],
   "obrigatoria": false
 }
