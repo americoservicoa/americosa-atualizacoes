@@ -1,11 +1,12 @@
 {
-  "codigo": 117,
-  "nome": "0.4.117",
-  "arquivo": "americo-0.4.117.apk",
-  "sha256": "5d19cb1d92a5550d6dd1864084e9eca924dc7170dc6b5906ed5294c24fda8940",
-  "bytes": 32163594,
+  "codigo": 119,
+  "nome": "0.4.119",
+  "arquivo": "americo-0.4.119.apk",
+  "sha256": "726f77388106d389728c625ec2e5b8032f4f4618afb9bb19bc51ac7f4b88111a",
+  "bytes": 32196402,
   "novidades": [
-    "Ao editar a OS, dá para escrever um serviço que não está na tabela"
+    "Cliente aprovou? O app já leva para pedir as peças ao vendedor",
+    "Lembrete de pendências a cada 30 minutos: mude o tempo e o horário no Perfil"
   ],
   "obrigatoria": false
 }
