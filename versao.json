@@ -1,13 +1,13 @@
 {
-  "codigo": 108,
-  "nome": "0.4.108",
-  "arquivo": "americo-0.4.108.apk",
-  "sha256": "9102135d553f82d82f44cdbb38859eaec048d385c166b2b3580f914e3f0b311f",
-  "bytes": 10938123,
+  "codigo": 110,
+  "nome": "0.4.110",
+  "arquivo": "americo-0.4.110.apk",
+  "sha256": "e7e68884b7ce2681a800a0ac64246ea7460d2849773c32f6ce4ef89a45676a3e",
+  "bytes": 32065070,
   "novidades": [
-    "Som novo nas notificações: turbina, um pouco mais alto",
-    "Checklist mais curto: saíram extintor e documento",
-    "Na OS, o mecânico vê o preço do cliente e a comissão dele"
+    "Abrir OS: leia a placa com a câmera",
+    "Carro novo: escolha marca e modelo na lista, sem digitar",
+    "Campo do motor na OS, no PDF e no pedido de peças"
   ],
   "obrigatoria": false
 }
